@@ -1,0 +1,157 @@
+{
+  "dataset_id": "ukraine_analgesics_verification_log",
+  "pass": "03",
+  "observed_at": "2026-11-29",
+  "source": {
+    "publisher": "Державний реєстр лікарських засобів України",
+    "url": "https://drlz.moz.gov.ua/register/products/",
+    "accessed_at": "2026-11-29"
+  },
+  "scope": "Targeted individual-card verification for nimesulide, naproxen, dexketoprofen and topical ketoprofen. Registration observations only; no DrugProduct entities created.",
+  "records": [
+    {
+      "inn": "Nimesulide",
+      "registration_number": "UA/5536/02/01",
+      "name": "НІМЕСУЛІД",
+      "status": "Чинний",
+      "valid_to": "2029-01-29",
+      "holder": "АТ «Лубнифарм»",
+      "url": "https://drlz.moz.gov.ua/register/product/55327",
+      "dosage_form": "гель",
+      "strength": "10 мг/г",
+      "presentation": "30 г, 40 г або 100 г у тубі; по 1 тубі в пачці",
+      "atc": "M02AA26",
+      "note": "Окрема місцева форма; не об'єднувати з пероральними формами німесуліду."
+    },
+    {
+      "inn": "Nimesulide",
+      "registration_number": "UA/5536/01/01",
+      "name": "НІМЕСУЛІД",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "АТ «Лубнифарм»",
+      "url": "https://drlz.moz.gov.ua/register/product/24931",
+      "dosage_form": "таблетки",
+      "strength": "100 мг",
+      "presentation": "10 таблеток у блістері; декілька конфігурацій кількості блістерів",
+      "atc": "M01AX17",
+      "note": "Упаковки с 1, 2, 3 или 10 блистерами — Package variants, не отдельные DrugProduct."
+    },
+    {
+      "inn": "Nimesulide",
+      "registration_number": "UA/20642/01/01",
+      "name": "НІМЕСУЛІД",
+      "status": "Чинний",
+      "valid_to": "2029-10-09",
+      "holder": "ПрАТ «Фармацевтична фірма «Дарниця»",
+      "url": "https://drlz.moz.gov.ua/register/product/24927",
+      "dosage_form": null,
+      "strength": null,
+      "missing": [
+        "dosage form",
+        "strength"
+      ],
+      "note": "Карточка подтверждает действующую регистрацию, INN и держателя; форма/дозировка в доступном извлечении не отображены."
+    },
+    {
+      "inn": "Nimesulide",
+      "registration_number": "UA/9855/01/01",
+      "name": "НІМЕСИЛ",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "Laboratori Guidotti S.p.A.",
+      "url": "https://drlz.moz.gov.ua/register/product/24926",
+      "dosage_form": "гранулы для пероральной суспензии",
+      "strength": null,
+      "missing": [
+        "strength"
+      ],
+      "note": "Дозировку необходимо дочитать из полной карточки; не переносить автоматически из других препаратов нимесулида."
+    },
+    {
+      "inn": "Naproxen",
+      "registration_number": "UA/16449/01/01",
+      "name": "НАПРОКСЕН",
+      "status": "Чинний на дату наблюдения",
+      "valid_to": "2026-11-29",
+      "holder": "ТОВ «Фармацевтична компанія «Здоров'я»",
+      "url": "https://drlz.moz.gov.ua/register/product/31580",
+      "dosage_form": null,
+      "strength": null,
+      "missing": [
+        "dosage form",
+        "strength",
+        "post-expiry status"
+      ],
+      "note": "Срок действия указан включительно по 29.11.2026. Требуется повторная проверка после этой даты; не считать регистрацию действующей после 29.11.2026 без нового наблюдения."
+    },
+    {
+      "inn": "Dexketoprofen",
+      "registration_number": "UA/19114/01/01",
+      "name": "ДЕКСКЕТОПРОФЕН",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "АТ «Лубнифарм»",
+      "url": "https://drlz.moz.gov.ua/register/product/55479",
+      "dosage_form": "таблетки, вкриті плівковою оболонкою",
+      "strength": "25 мг",
+      "presentation": "10 таблеток у блистере; пачки по 1, 3, 5 или 10 блистеров",
+      "atc": "M01AE17",
+      "note": "Текущая карточка от 11.09.2026 подтверждает бессрочный статус. Более старая карточка /53126 с тем же номером РП и сроком до 23.12.2026 — прежняя запись/срез; текущей считать карточку /55479."
+    },
+    {
+      "inn": "Ketoprofen",
+      "registration_number": "UA/8041/01/01",
+      "name": "КЕТУМ-ГЕЛЬ",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "Mepro Pharmaceuticals Pvt. Ltd. (владелец РП: Mili Healthcare Limited)",
+      "url": "https://drlz.moz.gov.ua/register/product/24203",
+      "dosage_form": "гель",
+      "strength": "2,5%",
+      "presentation": "50 г в тубе; 1 туба в картонной коробке",
+      "atc": "M02AA10",
+      "note": "Отдельная регистрация местного кетопрофена."
+    },
+    {
+      "inn": "Ketoprofen",
+      "registration_number": "UA/8589/01/01",
+      "name": "Ф-ГЕЛЬ",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "ПрАТ «Фармацевтична фірма «Дарниця»",
+      "url": "https://drlz.moz.gov.ua/register/product/26202",
+      "dosage_form": "гель",
+      "strength": "25 мг/г",
+      "presentation": "30 г в тубе; 1 туба в пачке",
+      "atc": "M02AA10",
+      "note": "Подтверждены регистрация, держатель, концентрация и упаковка."
+    },
+    {
+      "inn": "Ketoprofen",
+      "registration_number": "UA/15957/01/01",
+      "name": "КЕТОГЕЛЬ-ЗДОРОВ'Я",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "ТОВ «Корпорація «Здоров'я»",
+      "url": "https://drlz.moz.gov.ua/register/product/24169",
+      "dosage_form": "гель",
+      "strength": "25 мг/г",
+      "presentation": "50 г или 100 г в тубе; 1 туба в картонной коробке",
+      "atc": "M02AA10",
+      "note": "Разные размеры туб — варианты упаковки одного зарегистрированного продукта."
+    }
+  ],
+  "deduplication": [
+    "Nimesulide UA/5536/01/01 (tablets 100 mg) and UA/5536/02/01 (gel 10 mg/g) are different dosage forms and distinct DrugProducts.",
+    "Ketum-gel, F-gel and Ketogel-Zdorovya are separate registrations/holders; same INN and topical dosage form do not make them one product.",
+    "Nimesil granules and oral nimesulide tablets are separate dosage-form products.",
+    "Naproxen registration UA/16449/01/01 expires inclusively on 2026-11-29; post-date status unresolved.",
+    "Dexketoprofen: use current card product/55479 (unlimited status, 25 mg film-coated tablets); retain older product/53126 as a historical/conflicting observation, not current status."
+  ],
+  "normalization_gate": {
+    "normalized_drug_products_added": 0,
+    "publication_ready": false,
+    "reason": "Registration-level facts only. DrugProduct graph is not created in this pass; incomplete fields remain explicitly null."
+  }
+}
