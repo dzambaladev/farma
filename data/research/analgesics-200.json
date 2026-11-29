@@ -2091,17 +2091,17 @@
     },
     {
       "id": "candidate_combination_analgesics_29",
-      "name_original": "СПАЗМАЛГОН таблетки",
-      "inn": "Combination — composition to verify",
+      "name_original": "ПАРАЦЕТАМОЛ, окрема реєстраційна позиція-кандидат",
+      "inn": "Paracetamol",
       "registration_number": null,
       "registry_url": null,
       "registry_status": "not_yet_verified",
       "holder": null,
       "observed_valid_to": null,
-      "group": "combination_analgesics",
+      "group": "paracetamol",
       "evidence": "research_candidate_name_only",
       "product_normalization": "pending",
-      "notes": "Кандидат, сформований за назвою/формою; точну реєстраційну картку та унікальність DrugProduct ще не підтверджено. Не публікувати."
+      "notes": "Кандидат для перевірки: не вважати підтвердженим без конкретного номера РП."
     },
     {
       "id": "candidate_metamizole_bionica_ua14447_01_01",
