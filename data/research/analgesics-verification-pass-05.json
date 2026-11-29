@@ -1,0 +1,155 @@
+{
+  "dataset_id": "ukraine_analgesics_verification_log",
+  "pass": "05",
+  "observed_at": "2026-11-29",
+  "source": {
+    "publisher": "Державний реєстр лікарських засобів України",
+    "url": "https://drlz.moz.gov.ua/register/products/",
+    "accessed_at": "2026-11-29"
+  },
+  "scope": "Closure of selected incomplete registry-card observations. Explicitly excludes active pharmaceutical ingredients/substances from finished DrugProduct candidates.",
+  "records": [
+    {
+      "inn": "Ibuprofen",
+      "registration_number": "UA/16147/01/01",
+      "name": "ІБУПРОФЕН",
+      "status": "Чинний",
+      "valid_to": "2027-06-20",
+      "holder": "ТОВ «Фармацевтична фірма «Вертекс»",
+      "url": "https://drlz.moz.gov.ua/register/product/27789",
+      "dosage_form": "капсули",
+      "strength": "200 мг",
+      "presentation": "10 капсул у блістері; 1 або 2 блістери у коробці"
+    },
+    {
+      "inn": "Ibuprofen",
+      "registration_number": "UA/16147/01/02",
+      "name": "ІБУПРОФЕН",
+      "status": "Чинний",
+      "valid_to": "2027-06-20",
+      "holder": "ТОВ «Фармацевтична фірма «Вертекс»",
+      "url": "https://drlz.moz.gov.ua/register/product/27788",
+      "dosage_form": "капсули",
+      "strength": "400 мг",
+      "presentation": "10 капсул у блістері; 1 або 2 блістери у коробці"
+    },
+    {
+      "inn": "Ibuprofen",
+      "registration_number": "UA/7108/01/01",
+      "name": "ІБУПРОФЕН",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "ПрАТ «Технолог»",
+      "url": "https://drlz.moz.gov.ua/register/product/27790",
+      "dosage_form": "таблетки, вкриті оболонкою",
+      "strength": "200 мг",
+      "presentation": "10 таблеток у блістері; 5 блістерів у пачці; також 90 блістерів у коробці"
+    },
+    {
+      "inn": "Ibuprofen",
+      "registration_number": "UA/6045/01/01",
+      "name": "ІБУПРОМ",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "Юнілаб, ЛП",
+      "url": "https://drlz.moz.gov.ua/register/product/27776",
+      "dosage_form": "таблетки, вкриті оболонкою",
+      "strength": "200 мг",
+      "presentation": "2 таблетки у саше; 10 таблеток у блістері; 50 таблеток у флаконі"
+    },
+    {
+      "inn": "Nimesulide",
+      "registration_number": "UA/20642/01/01",
+      "name": "НІМЕСУЛІД",
+      "status": "Чинний",
+      "valid_to": "2029-10-09",
+      "holder": "ПрАТ «Фармацевтична фірма «Дарниця»",
+      "url": "https://drlz.moz.gov.ua/register/product/24927",
+      "dosage_form": "гранули для оральної суспензії",
+      "strength": "100 мг/2 г",
+      "presentation": "2 г гранул у саше; 30 саше у коробці"
+    },
+    {
+      "inn": "Nimesulide",
+      "registration_number": "UA/9855/01/01",
+      "name": "НІМЕСИЛ®",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "Лабораторі ГІДОТТІ С.п.А.",
+      "url": "https://drlz.moz.gov.ua/register/product/24926",
+      "dosage_form": "гранули для оральної суспензії",
+      "strength": "100 мг/2 г",
+      "presentation": "2 г в однодозовому пакеті; 9, 15 або 30 пакетів у коробці"
+    },
+    {
+      "inn": "Ketorolac trometamol",
+      "registration_number": "UA/4961/01/01",
+      "name": "КЕТОРОЛАК-ЗДОРОВ'Я",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "ТОВ «Корпорація «Здоров’я»",
+      "url": "https://drlz.moz.gov.ua/register/product/24195",
+      "dosage_form": "розчин для ін'єкцій",
+      "strength": "30 мг/мл",
+      "presentation": "1 мл ампули; упаковки по 5 або 10 ампул"
+    },
+    {
+      "inn": "Ketorolac trometamol",
+      "registration_number": "UA/2566/02/01",
+      "name": "КЕТОРОЛ",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "Д-р Редді'с Лабораторіс Лтд",
+      "url": "https://drlz.moz.gov.ua/register/product/24190",
+      "dosage_form": "таблетки, вкриті плівковою оболонкою",
+      "strength": "10 мг",
+      "presentation": "10 таблеток у Alu-Alu блістері; 2 блістери у пачці"
+    },
+    {
+      "inn": "Ketorolac trometamol",
+      "registration_number": "UA/18105/01/01",
+      "name": "КЕТОРОЛ ЕКСПРЕС",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "Д-р Редді'с Лабораторіс Лтд",
+      "url": "https://drlz.moz.gov.ua/register/product/24193",
+      "dosage_form": "таблетки, що диспергуються в ротовій порожнині",
+      "strength": "10 мг",
+      "presentation": "10 таблеток у блістері; 1 або 10 блістерів у коробці"
+    },
+    {
+      "inn": "Diclofenac sodium",
+      "registration_number": "UA/19686/01/01",
+      "name": "ДИКЛОФЕНАК",
+      "status": "Чинний",
+      "valid_to": "2027-10-07",
+      "holder": "АТ «Лубнифарм»",
+      "url": "https://drlz.moz.gov.ua/register/product/36161",
+      "dosage_form": "гель",
+      "strength": "50 мг/г",
+      "presentation": "35 г, 40 г або 100 г у тубі; 1 туба у пачці"
+    }
+  ],
+  "excluded_or_not_finished": [
+    {
+      "registration_number": "UA/16449/01/01",
+      "name": "НАПРОКСЕН",
+      "classification": "active_pharmaceutical_ingredient",
+      "evidence": "crystalline powder (substance) in double polyethylene bags for pharmaceutical use",
+      "status_note": "register shows active through 2026-11-29 inclusive; status after this date unverified",
+      "url": "https://drlz.moz.gov.ua/register/product/31580"
+    },
+    {
+      "registration_number": "UA/14447/01/01",
+      "name": "МЕТАМІЗОЛ НАТРІЮ",
+      "classification": "active_pharmaceutical_ingredient",
+      "evidence": "powder (substance) in polyethylene bags for pharmaceutical use",
+      "url": "https://drlz.moz.gov.ua/register/product/31434"
+    }
+  ],
+  "notes": [
+    "Registration numbers UA/16147/01/01 and /01/02 are 200 mg and 400 mg ibuprofen capsules respectively.",
+    "Nimesulide-Darnitsa and Nimesil both show granules for oral suspension 100 mg/2 g, but have different product names and registration holders; retain separate branded product records and link them to a shared presentation-equivalence group rather than merging.",
+    "Naproxen and metamizole records above are API/substance registrations, not finished medicines; exclude from DrugProduct count."
+  ]
+}
