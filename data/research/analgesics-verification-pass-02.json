@@ -1,0 +1,504 @@
+{
+  "dataset_id": "ukraine_analgesics_verification_log",
+  "pass": "02",
+  "observed_at": "2026-11-29",
+  "source": {
+    "publisher": "Державний реєстр лікарських засобів України",
+    "url": "https://drlz.moz.gov.ua/register/products/",
+    "accessed_at": "2026-11-29"
+  },
+  "scope": "Individual registration-card review for ibuprofen, paracetamol, meloxicam and diclofenac. Registration observations only; no normalized DrugProduct entities created.",
+  "records": [
+    {
+      "inn": "Ibuprofen",
+      "registration_number": "UA/16147/01/02",
+      "name": "ІБУПРОФЕН",
+      "status": "Чинний",
+      "valid_to": "2027-06-20",
+      "holder": "ТОВ «Фармацевтична фірма «Вертекс»",
+      "url": "https://drlz.moz.gov.ua/register/product/27788",
+      "captured": [
+        "registration number",
+        "status",
+        "validity",
+        "holder",
+        "INN"
+      ],
+      "missing": [
+        "dosage form",
+        "strength"
+      ],
+      "note": "Separate registration from UA/16147/01/01; exact product identity requires full form/strength comparison."
+    },
+    {
+      "inn": "Ibuprofen",
+      "registration_number": "UA/19458/01/01",
+      "name": "ІБУПРОФЕН",
+      "status": "Чинний",
+      "valid_to": "2027-10-07",
+      "holder": "ТОВ «ІНФАРМА Трейдінг»",
+      "url": "https://drlz.moz.gov.ua/register/product/27785",
+      "captured": [
+        "registration number",
+        "status",
+        "validity",
+        "holder",
+        "INN"
+      ],
+      "missing": [
+        "dosage form",
+        "strength"
+      ],
+      "note": "Separate registration UA/19458/01/02 also exists; do not assume package variants or product identity without comparing form and strength."
+    },
+    {
+      "inn": "Ibuprofen",
+      "registration_number": "UA/19458/01/02",
+      "name": "ІБУПРОФЕН",
+      "status": "Чинний",
+      "valid_to": "2027-10-07",
+      "holder": "ТОВ «ІНФАРМА Трейдінг»",
+      "url": "https://drlz.moz.gov.ua/register/product/27787",
+      "captured": [
+        "registration number",
+        "status",
+        "validity",
+        "holder",
+        "INN"
+      ],
+      "missing": [
+        "dosage form",
+        "strength"
+      ],
+      "note": "Paired registration with UA/19458/01/01; individual card exists, but captured extract does not establish whether these represent different strengths/forms."
+    },
+    {
+      "inn": "Ibuprofen",
+      "registration_number": "UA/7108/01/01",
+      "name": "ІБУПРОФЕН",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "ПрАТ «Технолог»",
+      "url": "https://drlz.moz.gov.ua/register/product/27790",
+      "captured": [
+        "registration number",
+        "status",
+        "validity",
+        "holder",
+        "INN"
+      ],
+      "missing": [
+        "dosage form",
+        "strength"
+      ],
+      "note": "Card-level confirmation; strength/form not visible in captured extract."
+    },
+    {
+      "inn": "Ibuprofen",
+      "registration_number": "UA/6045/01/01",
+      "name": "ІБУПРОМ",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "Юнілаб, ЛП",
+      "url": "https://drlz.moz.gov.ua/register/product/27776",
+      "captured": [
+        "registration number",
+        "status",
+        "validity",
+        "holder",
+        "INN"
+      ],
+      "missing": [
+        "dosage form",
+        "strength"
+      ],
+      "note": "Brand name and INN confirmed; full presentation not transcribed."
+    },
+    {
+      "inn": "Ibuprofen",
+      "registration_number": "UA/11677/01/01",
+      "name": "ІБУПРОФЕН-ЗДОРОВ’Я",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "ТОВ «Корпорація «Здоров’я»",
+      "url": "https://drlz.moz.gov.ua/register/product/27796",
+      "captured": [
+        "registration number",
+        "status",
+        "validity",
+        "holder",
+        "INN",
+        "capsule 200 mg presentation"
+      ],
+      "dosage_form": "капсули",
+      "strength": "200 мг",
+      "note": "Card lists capsules 200 mg; pack configurations (10 capsules, 1 or 2 blisters) are not separate products."
+    },
+    {
+      "inn": "Ibuprofen",
+      "registration_number": "UA/11677/01/02",
+      "name": "ІБУПРОФЕН-ЗДОРОВ’Я",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "ТОВ «Корпорація «Здоров’я»",
+      "url": "https://drlz.moz.gov.ua/register/product/27797",
+      "captured": [
+        "registration number",
+        "status",
+        "validity",
+        "holder",
+        "INN"
+      ],
+      "missing": [
+        "dosage form",
+        "strength"
+      ],
+      "note": "Separate registration number; exact strength/form must be checked before deciding whether it is a distinct DrugProduct from UA/11677/01/01."
+    },
+    {
+      "inn": "Ibuprofen",
+      "registration_number": "UA/20807/01/01",
+      "name": "ІБУПРОФЕН",
+      "status": "Чинний",
+      "valid_to": "2030-03-27",
+      "holder": "АТ «Фармак»",
+      "url": "https://drlz.moz.gov.ua/register/product/32873",
+      "captured": [
+        "registration number",
+        "status",
+        "validity",
+        "holder",
+        "INN",
+        "film-coated tablets 200 mg and 400 mg"
+      ],
+      "dosage_form": "таблетки, вкриті плівковою оболонкою",
+      "strengths": [
+        "200 мг",
+        "400 мг"
+      ],
+      "note": "Card lists two strengths and multiple pack counts. Treat strengths as potential distinct DrugProducts; pack counts are packaging variants."
+    },
+    {
+      "inn": "Paracetamol",
+      "registration_number": "UA/20774/01/01",
+      "name": "ПАРАЦЕТАМОЛ",
+      "status": "Чинний",
+      "valid_to": "2030-02-11",
+      "holder": "АТ «Лубнифарм»",
+      "url": "https://drlz.moz.gov.ua/register/product/49045",
+      "captured": [
+        "registration number",
+        "status",
+        "validity",
+        "holder",
+        "INN",
+        "film-coated tablets 500 mg"
+      ],
+      "dosage_form": "таблетки, вкриті плівковою оболонкою",
+      "strength": "500 мг",
+      "note": "Several blister counts are package variants, not separate DrugProducts."
+    },
+    {
+      "inn": "Paracetamol",
+      "registration_number": "UA/17842/01/01",
+      "name": "ПАРАМОЛ",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "ДП «Фарматрейд»",
+      "url": "https://drlz.moz.gov.ua/register/product/18129",
+      "captured": [
+        "registration number",
+        "status",
+        "validity",
+        "holder",
+        "INN",
+        "infusion solution 1000 mg/100 ml"
+      ],
+      "dosage_form": "розчин для інфузій",
+      "strength": "1000 мг/100 мл",
+      "presentation": "контейнер 100 мл",
+      "note": "Distinct dosage form from oral paracetamol tablets; single 100 ml container pack."
+    },
+    {
+      "inn": "Paracetamol",
+      "registration_number": "UA/17677/01/01",
+      "name": "ПАРАЦЕТАМОЛ",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "АТ «Лубнифарм»",
+      "url": "https://drlz.moz.gov.ua/register/product/31847",
+      "captured": [
+        "registration number",
+        "status",
+        "validity",
+        "holder",
+        "INN",
+        "tablets 325 mg"
+      ],
+      "dosage_form": "таблетки",
+      "strength": "325 мг",
+      "note": "Card lists multiple blister/package counts; these are packaging variants."
+    },
+    {
+      "inn": "Paracetamol",
+      "registration_number": "UA/11685/01/02",
+      "name": "ПАРАЦЕТАМОЛ",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "ТОВ «Корпорація «Здоров’я»",
+      "url": "https://drlz.moz.gov.ua/register/product/28726",
+      "captured": [
+        "registration number",
+        "status",
+        "validity",
+        "holder",
+        "INN"
+      ],
+      "missing": [
+        "dosage form",
+        "strength"
+      ],
+      "note": "Card confirms registration and holder; exact form/strength not present in captured extract."
+    },
+    {
+      "inn": "Paracetamol",
+      "registration_number": "UA/11685/01/01",
+      "name": "ПАРАЦЕТАМОЛ",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "ТОВ «Корпорація «Здоров’я»",
+      "url": "https://drlz.moz.gov.ua/register/product/28727",
+      "captured": [
+        "registration number",
+        "status",
+        "validity",
+        "holder",
+        "INN"
+      ],
+      "missing": [
+        "dosage form",
+        "strength"
+      ],
+      "note": "Paired registration UA/11685/01/02; exact distinction not established by captured extract."
+    },
+    {
+      "inn": "Paracetamol",
+      "registration_number": "UA/11525/01/01",
+      "name": "ПАРАЦЕТАМОЛ",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "ТОВ «ДКП «Фармацевтична фабрика»",
+      "url": "https://drlz.moz.gov.ua/register/product/28728",
+      "captured": [
+        "registration number",
+        "status",
+        "validity",
+        "holder",
+        "INN"
+      ],
+      "missing": [
+        "dosage form",
+        "strength"
+      ],
+      "note": "Card confirms registration and holder; exact form/strength not present in captured extract."
+    },
+    {
+      "inn": "Meloxicam",
+      "registration_number": "UA/18276/01/01",
+      "name": "МЕЛОКСИКАМ",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "АТ «Лубнифарм»",
+      "url": "https://drlz.moz.gov.ua/register/product/33217",
+      "captured": [
+        "registration number",
+        "status",
+        "validity",
+        "holder",
+        "INN"
+      ],
+      "missing": [
+        "dosage form",
+        "strength"
+      ],
+      "note": "Updated MOH order dated 05.11.2026 visible on card. Need full presentation transcription."
+    },
+    {
+      "inn": "Meloxicam",
+      "registration_number": "UA/7390/02/01",
+      "name": "МЕЛОКСИКАМ",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "ПрАТ «Лекхім-Харків»",
+      "url": "https://drlz.moz.gov.ua/register/product/24618",
+      "captured": [
+        "registration number",
+        "status",
+        "validity",
+        "holder",
+        "INN",
+        "tablets 7.5 mg"
+      ],
+      "dosage_form": "таблетки",
+      "strength": "7,5 мг",
+      "note": "Distinct from injection registrations; pack sizes are not separate products."
+    },
+    {
+      "inn": "Meloxicam",
+      "registration_number": "UA/14486/01/01",
+      "name": "МЕЛОКСИКАМ",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "ТОВ «БЕРКАНА +»",
+      "url": "https://drlz.moz.gov.ua/register/product/24617",
+      "captured": [
+        "registration number",
+        "status",
+        "validity",
+        "holder",
+        "INN",
+        "injection 15 mg/1.5 ml"
+      ],
+      "dosage_form": "розчин для ін’єкцій",
+      "strength": "15 мг/1,5 мл",
+      "presentation": "5 ампул у блістері",
+      "note": "Injection presentation; package configuration does not create separate DrugProduct."
+    },
+    {
+      "inn": "Meloxicam",
+      "registration_number": "UA/14916/01/01",
+      "name": "МОВІКСИКАМ",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "Мові Хелс ГмбХ",
+      "url": "https://drlz.moz.gov.ua/register/product/24766",
+      "captured": [
+        "registration number",
+        "status",
+        "validity",
+        "holder",
+        "INN"
+      ],
+      "missing": [
+        "dosage form",
+        "strength"
+      ],
+      "note": "Card confirms meloxicam and holder; dosage form/strength not captured."
+    },
+    {
+      "inn": "Diclofenac sodium",
+      "registration_number": "UA/7167/01/02",
+      "name": "ДИКЛОФЕНАК",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "ПрАТ Фармацевтична фабрика «Віола»",
+      "url": "https://drlz.moz.gov.ua/register/product/49358",
+      "captured": [
+        "registration number",
+        "status",
+        "validity",
+        "holder",
+        "INN",
+        "gel 5%"
+      ],
+      "dosage_form": "гель",
+      "strength": "5%",
+      "note": "Current card ID 49358 is active and lists gel 5%. An older card ID 27456 for the same registration number is marked 'Втратив чинність'; use the current active card, not the obsolete record."
+    },
+    {
+      "inn": "Diclofenac sodium",
+      "registration_number": "UA/19686/01/01",
+      "name": "ДИКЛОФЕНАК",
+      "status": "Чинний",
+      "valid_to": "2027-10-07",
+      "holder": "АТ «Лубнифарм»",
+      "url": "https://drlz.moz.gov.ua/register/product/36161",
+      "captured": [
+        "registration number",
+        "status",
+        "validity",
+        "holder",
+        "INN"
+      ],
+      "missing": [
+        "dosage form",
+        "strength"
+      ],
+      "note": "Card confirms registration and holder; complete presentation not captured."
+    },
+    {
+      "inn": "Diclofenac sodium",
+      "registration_number": "UA/0708/01/01",
+      "name": "ДИКЛОФЕНАК",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "ПрАТ «Хімфармзавод «Червона Зірка»",
+      "url": "https://drlz.moz.gov.ua/register/product/34453",
+      "captured": [
+        "registration number",
+        "status",
+        "validity",
+        "holder",
+        "INN"
+      ],
+      "missing": [
+        "dosage form",
+        "strength"
+      ],
+      "note": "Distinct registration from UA/0708/02/01; do not merge without comparing form/strength."
+    },
+    {
+      "inn": "Diclofenac",
+      "registration_number": "UA/0708/02/01",
+      "name": "ДИКЛОФЕНАК",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "ПрАТ «Хімфармзавод «Червона Зірка»",
+      "url": "https://drlz.moz.gov.ua/register/product/36040",
+      "captured": [
+        "registration number",
+        "status",
+        "validity",
+        "holder",
+        "INN"
+      ],
+      "missing": [
+        "dosage form",
+        "strength"
+      ],
+      "note": "Distinct registration from UA/0708/01/01; full dosage form/strength still to be transcribed."
+    },
+    {
+      "inn": "Diclofenac sodium",
+      "registration_number": "UA/7239/01/01",
+      "name": "ДИКЛОФЕНАК",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "ПрАТ «Лекхім-Харків»",
+      "url": "https://drlz.moz.gov.ua/register/product/23445",
+      "captured": [
+        "registration number",
+        "status",
+        "validity",
+        "holder",
+        "INN"
+      ],
+      "missing": [
+        "dosage form",
+        "strength"
+      ],
+      "note": "Card confirms active registration and holder; presentation not captured."
+    }
+  ],
+  "dedup_and_identity_notes": [
+    "The registry registration number identifies a registration record, not automatically one normalized DrugProduct. Where one registration card lists multiple strengths (e.g. Farmak ibuprofen 200 mg and 400 mg), assess whether separate DrugProduct entities are required by the data model.",
+    "Multiple package counts within one strength/form are Package variants, not separate DrugProducts.",
+    "Paired registrations UA/19458/01/01 and UA/19458/01/02; UA/11677/01/01 and UA/11677/01/02; UA/11685/01/01 and UA/11685/01/02; UA/0708/01/01 and UA/0708/02/01 remain unresolved for identity until full forms/strengths are compared.",
+    "Current Diclofenac Viola card at product/49358 is active; older product/27456 for the same registration number is inactive. Keep both observations in provenance if needed, but do not treat the inactive page as current status."
+  ],
+  "normalization_gate": {
+    "normalized_drug_products_added": 0,
+    "publication_ready": false,
+    "reason": "This pass records individual registration-card facts; incomplete form/strength fields are intentionally left unresolved. No normalized entities were created."
+  }
+}
