@@ -1,0 +1,184 @@
+{
+  "dataset_id": "ukraine_analgesics_verification_log",
+  "version": "0.1.0",
+  "observed_at": "2026-11-29",
+  "source": {
+    "publisher": "Державний реєстр лікарських засобів України",
+    "url": "https://drlz.moz.gov.ua/register/products/",
+    "accessed_at": "2026-11-29"
+  },
+  "scope": "Append-only verification pass. Registration-level observations, not normalized DrugProduct records. Packaging variants are not separate products.",
+  "confirmed_cards": [
+    {
+      "registration_number": "UA/16147/01/01",
+      "name": "ІБУПРОФЕН",
+      "inn": "Ibuprofen",
+      "status": "Чинний",
+      "valid_to": "2027-06-20",
+      "holder": "ТОВ «Фармацевтична фірма «Вертекс»",
+      "registry_url": "https://drlz.moz.gov.ua/register/product/27789",
+      "dosage_form": null,
+      "strength": null,
+      "evidence_note": "Official card confirms INN, status and holder; strength/form need full transcription."
+    },
+    {
+      "registration_number": "UA/3304/01/01",
+      "name": "ІБУПРОФЕН",
+      "inn": "Ibuprofen",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "ПАТ «НВЦ «Борщагівський ХФЗ»",
+      "registry_url": "https://drlz.moz.gov.ua/register/product/27793",
+      "dosage_form": "таблетка, вкрита плівковою оболонкою",
+      "strength": null,
+      "evidence_note": "Official page confirms INN, form and holder; strength not captured."
+    },
+    {
+      "registration_number": "UA/19615/01/01",
+      "name": "ПАРАЦЕТАМОЛ",
+      "inn": "Paracetamol",
+      "status": "Чинний",
+      "valid_to": "2028-01-01",
+      "holder": "ПрАТ «Технолог»",
+      "registry_url": "https://drlz.moz.gov.ua/register/product/18133",
+      "dosage_form": "таблетки, вкриті оболонкою",
+      "strength": "500 мг",
+      "evidence_note": "Official card confirms INN, form, strength and holder."
+    },
+    {
+      "registration_number": "UA/4961/02/01",
+      "name": "КЕТОРОЛАК - ЗДОРОВ`Я",
+      "inn": "Ketorolac trometamol",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "ТОВ «Корпорація «Здоров’я»",
+      "registry_url": "https://drlz.moz.gov.ua/register/product/24199",
+      "dosage_form": "таблетки",
+      "strength": "10 мг",
+      "evidence_note": "Official card confirms INN, form, strength and holder."
+    },
+    {
+      "registration_number": "UA/17057/01/01",
+      "name": "КЕТОРОЛАК-МІКРОХІМ",
+      "inn": "Ketorolac trometamol",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "ТОВ НВФ «МІКРОХІМ»",
+      "registry_url": "https://drlz.moz.gov.ua/register/product/24197",
+      "dosage_form": "розчин для ін’єкцій",
+      "strength": "30 мг/мл; 1 мл ампула",
+      "evidence_note": "Official card confirms INN, concentration, presentation and holder."
+    },
+    {
+      "registration_number": "UA/19203/01/01",
+      "name": "КЕТОРОЛАК-ЛУБНИФАРМ",
+      "inn": "Ketorolac trometamol",
+      "status": "Чинний",
+      "valid_to": "2027-02-10",
+      "holder": "АТ «Лубнифарм»",
+      "registry_url": "https://drlz.moz.gov.ua/register/product/24196",
+      "dosage_form": "розчин для ін’єкцій",
+      "strength": "30 мг/мл; 1 мл ампула",
+      "evidence_note": "Official card confirms INN, concentration, presentation and holder."
+    },
+    {
+      "registration_number": "UA/20370/01/01",
+      "name": "КЕТОРОЛАК-СОФАРМА",
+      "inn": "Ketorolac trometamol",
+      "status": "Чинний",
+      "valid_to": "2029-03-05",
+      "holder": "АТ «Софарма»",
+      "registry_url": "https://drlz.moz.gov.ua/register/product/24198",
+      "dosage_form": "розчин для ін’єкцій",
+      "strength": "30 мг/мл; 1 мл ампула",
+      "evidence_note": "Official card confirms INN, concentration, presentation and holder."
+    },
+    {
+      "registration_number": "UA/9855/01/01",
+      "name": "НІМЕСИЛ",
+      "inn": "Nimesulide",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "Лабораторі ГІДОТТІ С.п.А.",
+      "registry_url": "https://drlz.moz.gov.ua/register/product/24926",
+      "dosage_form": "гранули для пероральної суспензії",
+      "strength": null,
+      "evidence_note": "Official card confirms INN, status and holder; strength needs full transcription."
+    },
+    {
+      "registration_number": "UA/21123/01/01",
+      "name": "ДИКЛОФЕНАК",
+      "inn": "Diclofenac sodium",
+      "status": "Чинний",
+      "valid_to": "2031-01-15",
+      "holder": "ТОВ «ФАРМАСЕЛ»",
+      "registry_url": "https://drlz.moz.gov.ua/register/product/42976",
+      "dosage_form": "розчин для ін’єкцій",
+      "strength": "25 мг/мл; 3 мл ампула",
+      "evidence_note": "Official card confirms INN, concentration, presentation and holder."
+    },
+    {
+      "registration_number": "UA/14447/01/01",
+      "name": "МЕТАМІЗОЛ НАТРІЮ",
+      "inn": "Metamizole sodium",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "ТзОВ «БІОНІКА ЄВРОПА»",
+      "registry_url": "https://drlz.moz.gov.ua/register/product/31434",
+      "dosage_form": null,
+      "strength": null,
+      "evidence_note": "Official card confirms registration, status and holder; dosage form and strength not captured."
+    }
+  ],
+  "listing_only_candidates": [
+    {
+      "registration_number": "UA/2566/02/01",
+      "name": "КЕТОРОЛ",
+      "inn": "Ketorolac trometamol",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "Д-р Редді'с Лабораторіс Лтд",
+      "registry_listing_url": "https://drlz.moz.gov.ua/register/products/?page=415",
+      "evidence": "official_register_listing_only"
+    },
+    {
+      "registration_number": "UA/4961/01/01",
+      "name": "КЕТОРОЛАК-ЗДОРОВ'Я",
+      "inn": "Ketorolac trometamol",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "ТОВ «Корпорація «Здоров’я»",
+      "note": "Listing describes injection solution; individual card review required.",
+      "registry_listing_url": "https://drlz.moz.gov.ua/register/products/?page=415",
+      "evidence": "official_register_listing_only"
+    },
+    {
+      "registration_number": "UA/18105/01/01",
+      "name": "КЕТОРОЛ ЕКСПРЕС",
+      "inn": "Ketorolac trometamol",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "Д-р Редді'с Лабораторіс Лтд",
+      "registry_listing_url": "https://drlz.moz.gov.ua/register/products/?page=415",
+      "evidence": "official_register_listing_only"
+    }
+  ],
+  "date_sensitive_observation": {
+    "registration_number": "UA/16449/01/01",
+    "name": "НАПРОКСЕН",
+    "status_on_2026_11_29": "Чинний",
+    "valid_to": "2026-11-29",
+    "registry_url": "https://drlz.moz.gov.ua/register/product/31580",
+    "handling": "Valid through 2026-11-29 inclusive as displayed on observation date. Recheck on 2026-11-30 before treating as current beyond this date."
+  },
+  "deduplication_findings": [
+    "UA/4961/01/01 and UA/4961/02/01 are distinct registration numbers and different dosage forms (injection solution vs tablets); retain separately pending DrugProduct comparison.",
+    "UA/19203/01/01, UA/17057/01/01 and UA/20370/01/01 are separate ketorolac injection registrations, same concentration 30 mg/ml but distinct holders/manufacturers; do not split by ampoule count.",
+    "Multiple package configurations under one registration are package variants, not separate DrugProducts."
+  ],
+  "normalization_gate": {
+    "normalized_drug_products_added": 0,
+    "publication_ready": false,
+    "reason": "This pass records registration-card facts but does not yet create the full Ingredient/Brand/DrugProduct/Registration/Package/SourceAssertion graph. Some records lack strength or full dosage-form details."
+  }
+}
