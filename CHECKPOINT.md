@@ -81,3 +81,12 @@
 - Diclofenac UA/19686/01/01 remains incomplete (form/strength/presentation not captured).
 - Identity resolution: paired ibuprofen and paracetamol registrations differ in strength; they should be represented as separate DrugProducts. Pack counts remain Package variants.
 - No normalized DrugProduct entities added; publication gate remains false.
+
+
+## Analgesics verification pass 05 and identity resolution pass 01 — 2026-11-29
+
+- Added `data/research/analgesics-verification-pass-05.json` (commit `4e357df8145ab07aa250a9b21dc69ceb52704562`). Closed additional fields: Vertex ibuprofen 200/400 mg capsules; Technolog ibuprofen 200 mg coated tablets; Iburom 200 mg coated tablets; Nimesulide-Darnitsa 100 mg/2 g granules; Nimesil 100 mg/2 g granules; Ketorolac-Zdorovya injection 30 mg/ml; Ketorol 10 mg film-coated tablets; Ketorol Express 10 mg orally dispersible tablets; Diclofenac Lubnyfarm gel 50 mg/g.
+- Naproxen UA/16449/01/01 and Metamizole sodium UA/14447/01/01 are raw API/substance records (crystalline powder / powder for pharmaceutical use), not finished medicinal products. Exclude them from finished DrugProduct counts. Naproxen registration validity is displayed through 2026-11-29 inclusive; later status is unverified.
+- Added `data/research/analgesics-identity-resolution-pass-01.json` (commit `712ded18fdb3bbdcec9f16141b2951c20c51283f`; refined unresolved list in subsequent commit). It identifies 27 confirmed presentation signatures across 39 registration links in the reviewed subset. This is not the final count of branded DrugProduct entities: distinct named brands/holders sharing a signature remain separate product records unless brand identity is resolved; strengths and dosage forms are kept separate; package configurations are not products.
+- Remaining unresolved card-level cases: ibuprofen UA/3304/01/01 (strength), ibuprofen UA/11677/01/02 (form/strength), meloxicam UA/14916/01/01 (form/strength), diclofenac UA/7239/01/01 (form/strength). Naproxen post-expiry status requires recheck but the observed record is API-only.
+- Normalized DrugProduct entities added: 0. Research publication gate remains false. Next work is not to force a catalogue count from the 200-row queue; first resolve the remaining four cards, then decide brand-level identity and create the entity graph with SourceAssertions.
