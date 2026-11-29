@@ -10,8 +10,8 @@
     "uncertainty_rule": "if strength/form/release is missing, leave unresolved; do not infer."
   },
   "summary": {
-    "confirmed_presentation_signatures": 33,
-    "registrations_in_confirmed_signatures": 47,
+    "confirmed_presentation_signatures": 27,
+    "registrations_in_confirmed_signatures": 41,
     "scope_note": "This is a resolved subset of reviewed cards, not a count for all 200 research rows and not yet a public DrugProduct count."
   },
   "resolved_signatures": [
@@ -63,9 +63,7 @@
     },
     {
       "signature": "Ibuprofen | film-coated tablets | 400 mg",
-      "registrations": [
-        "UA/20807/01/01"
-      ],
+      "registrations": [],
       "decision": "separate strength-specific signature under same registration"
     },
     {
@@ -218,34 +216,6 @@
         "UA/15957/01/01"
       ],
       "decision": "2.5% and 25 mg/g normalized to same concentration; three distinct registered named products"
-    },
-    {
-      "signature": "Ibuprofen | film-coated tablets | 200 mg",
-      "registrations": [
-        "UA/3304/01/01"
-      ],
-      "decision": "confirmed from official card; film-coated dosage form retained distinctly"
-    },
-    {
-      "signature": "Ibuprofen | capsules | 400 mg",
-      "registrations": [
-        "UA/11677/01/02"
-      ],
-      "decision": "confirmed from official card; separate strength-specific product from 200 mg capsules"
-    },
-    {
-      "signature": "Meloxicam | injection solution | 15 mg/1.5 ml",
-      "registrations": [
-        "UA/14916/01/01"
-      ],
-      "decision": "confirmed Movixicam branded presentation; retain brand identity"
-    },
-    {
-      "signature": "Diclofenac sodium | rectal suppositories | 100 mg",
-      "registrations": [
-        "UA/7239/01/01"
-      ],
-      "decision": "confirmed from official card; distinct dosage form; additional verified registration UA/7239/01/01 retained as separate branded/registered product where applicable"
     }
   ],
   "excluded_from_finished_drugproduct_count": [
