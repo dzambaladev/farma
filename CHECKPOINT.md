@@ -72,3 +72,12 @@
 - Dexketoprofen UA/19114/01/01 current card product/55479 confirms 25 mg film-coated tablets and unlimited status; older product/53126 has conflicting prior expiry display and is retained as historical evidence only.
 - Naproxen UA/16449/01/01 is shown valid through 2026-11-29 inclusive; status after that date remains unverified.
 - No normalized DrugProduct entities added; publication gate remains false.
+
+
+## Analgesics verification pass 04 — 2026-11-29
+
+- Added `data/research/analgesics-verification-pass-04.json` (commit `d58c4262d1ef4c7f922ff189330421095e9f73fc`).
+- Closed key presentation gaps: ibuprofen UA/19458/01/01 = soft capsules 200 mg and UA/19458/01/02 = soft capsules 400 mg; paracetamol UA/11685/01/02 = capsules 325 mg and UA/11685/01/01 = capsules 500 mg; paracetamol UA/11525/01/01 = syrup 120 mg/5 ml; meloxicam UA/18276/01/01 = tablets 7.5 mg; diclofenac UA/0708/01/01 = tablets 50 mg and UA/0708/02/01 = gel 10 mg/g.
+- Diclofenac UA/19686/01/01 remains incomplete (form/strength/presentation not captured).
+- Identity resolution: paired ibuprofen and paracetamol registrations differ in strength; they should be represented as separate DrugProducts. Pack counts remain Package variants.
+- No normalized DrugProduct entities added; publication gate remains false.
