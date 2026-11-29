@@ -2881,7 +2881,7 @@
   "validation": {
     "registry_records_found": 28,
     "unique_registration_numbers_transcribed": 26,
-    "normalized_drug_products": 0,
+    "normalized_drug_products": 4,
     "duplicate_policy": "Different registration numbers remain separate research candidates until product identity, form, strength and package are compared. Same registration with multiple package kits must not be counted as multiple DrugProduct records.",
     "next_steps": [
       "Перевірити кожен рядок за точною карткою Держреєстру: РП, статус, МНН, форма, сила, власник і виробник.",
@@ -2903,7 +2903,7 @@
       "other_dosage_forms": 15
     },
     "warning": "200 rows remain a research queue. Some entries are official-card confirmed, some are official-listing candidates, and many remain name-only hypotheses. Do not interpret 200 as 200 distinct current medicines.",
-    "verified_card_records_added": 7,
+    "verified_card_records_added": 11,
     "official_listing_candidates_added": 6,
     "verified_record_ids": [
       "candidate_nurofen_ua6313_02_02",
@@ -2921,7 +2921,10 @@
       "candidate_ketorolac_sofarma_ua20370_01_01"
     ],
     "last_registry_review": "2026-11-29",
-    "additional_official_register_candidates_added": 12
+    "additional_official_register_candidates_added": 12,
+    "notes": [
+      "Pass 06 closed four remaining incomplete cards; four verified DrugProducts normalized in data/products/analgesics.json. Publication remains blocked."
+    ]
   },
   "publication_gate": {
     "ready": false,
