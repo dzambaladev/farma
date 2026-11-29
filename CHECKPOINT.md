@@ -90,3 +90,11 @@
 - Added `data/research/analgesics-identity-resolution-pass-01.json` (commit `712ded18fdb3bbdcec9f16141b2951c20c51283f`; refined unresolved list in subsequent commit). It identifies 27 confirmed presentation signatures across 39 registration links in the reviewed subset. This is not the final count of branded DrugProduct entities: distinct named brands/holders sharing a signature remain separate product records unless brand identity is resolved; strengths and dosage forms are kept separate; package configurations are not products.
 - Remaining unresolved card-level cases: ibuprofen UA/3304/01/01 (strength), ibuprofen UA/11677/01/02 (form/strength), meloxicam UA/14916/01/01 (form/strength), diclofenac UA/7239/01/01 (form/strength). Naproxen post-expiry status requires recheck but the observed record is API-only.
 - Normalized DrugProduct entities added: 0. Research publication gate remains false. Next work is not to force a catalogue count from the 200-row queue; first resolve the remaining four cards, then decide brand-level identity and create the entity graph with SourceAssertions.
+
+
+## Analgesics verification pass 06 and first normalization — 2026-11-29
+
+- Closed the four remaining incomplete cards from identity-resolution pass 01 using official State Register product cards: UA/3304/01/01 = ibuprofen film-coated tablets 200 mg; UA/11677/01/02 = ibuprofen capsules 400 mg; UA/14916/01/01 = Movixicam injection solution 15 mg/1.5 ml; UA/7239/01/01 = diclofenac sodium rectal suppositories 100 mg.
+- Added `data/research/analgesics-verification-pass-06.json` and updated the identity-resolution report to pass 02. Four additional presentation signatures are confirmed; the four card-level gaps are closed.
+- Added `data/products/analgesics.json` with 4 normalized DrugProducts, 3 Ingredients, 2 explicit Brands, 4 Registrations, 4 Packages, 4 Sources, 4 registration-holder roles and 20 SourceAssertions. Generic registered names are not promoted to protected brands; `brand_id=null` where no distinct brand is evidenced.
+- The 200-row research queue remains a candidate inventory, not 200 unique medicines. Four normalized DrugProducts is the only current normalized count for this category. `publication_gate.ready=false`.
