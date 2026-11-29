@@ -231,60 +231,24 @@
   ],
   "unresolved_or_partial": [
     {
-      "registration_number": "UA/16147/01/01",
-      "reason": "now complete in pass05"
-    },
-    {
       "registration_number": "UA/3304/01/01",
-      "reason": "strength missing"
+      "reason": "dosage form is film-coated tablet, but strength is still not captured"
     },
     {
       "registration_number": "UA/11677/01/02",
-      "reason": "form/strength not captured"
-    },
-    {
-      "registration_number": "UA/19458/01/01",
-      "reason": "now complete in pass04"
-    },
-    {
-      "registration_number": "UA/19458/01/02",
-      "reason": "now complete in pass04"
-    },
-    {
-      "registration_number": "UA/11685/01/01",
-      "reason": "now complete in pass04"
-    },
-    {
-      "registration_number": "UA/11685/01/02",
-      "reason": "now complete in pass04"
-    },
-    {
-      "registration_number": "UA/18276/01/01",
-      "reason": "now complete in pass04"
+      "reason": "form and strength not captured"
     },
     {
       "registration_number": "UA/14916/01/01",
-      "reason": "meloxicam form/strength not captured"
+      "reason": "meloxicam form and strength not captured"
     },
     {
       "registration_number": "UA/7239/01/01",
-      "reason": "diclofenac form/strength not captured"
-    },
-    {
-      "registration_number": "UA/19615/01/01",
-      "reason": "complete presentation; identity with other 500 mg coated tablets requires brand/product assignment"
-    },
-    {
-      "registration_number": "UA/20642/01/01",
-      "reason": "now complete in pass05"
-    },
-    {
-      "registration_number": "UA/9855/01/01",
-      "reason": "now complete in pass05"
+      "reason": "diclofenac form and strength not captured"
     },
     {
       "registration_number": "UA/16449/01/01",
-      "reason": "API/substance; not a finished medicine"
+      "reason": "API/substance record, excluded from finished DrugProduct count; status after 2026-11-29 needs recheck"
     }
   ],
   "cautions": [
