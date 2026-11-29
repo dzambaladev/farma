@@ -62,3 +62,13 @@
 - Выявлены пары регистраций, требующие сравнения формы и силы до дедупликации: UA/19458/01/01 и /01/02; UA/11677/01/01 и /01/02; UA/11685/01/01 и /01/02; UA/0708/01/01 и /02/01.
 - Нормализованных DrugProduct в этих проходах добавлено: 0. Исследовательские журналы не являются публичным каталогом; `publication_gate.ready=false`.
 - Коммит прохода 2: `db4ed45c6f0e84bd704ed8bbbbbe7b8c7a520c78`. CI #23 поставлен в очередь; итог проверить отдельно.
+
+
+## Analgesics verification pass 03 — 2026-11-29
+
+- Added `data/research/analgesics-verification-pass-03.json` (commit `22d21bd3f8484bf3874c7c64e49de88397690982`).
+- Verified nimesulide cards: UA/5536/01/01 (tablets 100 mg), UA/5536/02/01 (gel 10 mg/g), UA/20642/01/01 (form/strength still not captured), and Nimesil UA/9855/01/01 (granules; strength still missing).
+- Verified ketoprofen topical cards: Ketum-gel UA/8041/01/01 (2.5%), F-gel UA/8589/01/01 (25 mg/g), Ketogel-Zdorovya UA/15957/01/01 (25 mg/g).
+- Dexketoprofen UA/19114/01/01 current card product/55479 confirms 25 mg film-coated tablets and unlimited status; older product/53126 has conflicting prior expiry display and is retained as historical evidence only.
+- Naproxen UA/16449/01/01 is shown valid through 2026-11-29 inclusive; status after that date remains unverified.
+- No normalized DrugProduct entities added; publication gate remains false.
