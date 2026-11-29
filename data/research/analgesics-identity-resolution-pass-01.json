@@ -1,8 +1,8 @@
 {
   "dataset_id": "ukraine_analgesics_identity_resolution",
-  "pass": "01",
+  "pass": "02",
   "observed_at": "2026-11-29",
-  "basis": "Passes 01-05 of the official Ukrainian State Register verification log; DATA_MODEL.md identity rules.",
+  "basis": "Passes 01-06 of official Ukrainian State Register verification logs; DATA_MODEL.md identity rules.",
   "identity_rule": {
     "product_signature": "active ingredient(s) + strength expression/basis + dosage form + release characteristic where stated",
     "package_rule": "pack count, blister count, tube size and container configuration are Package variants, not separate DrugProducts when formulation is unchanged",
@@ -10,8 +10,8 @@
     "uncertainty_rule": "if strength/form/release is missing, leave unresolved; do not infer."
   },
   "summary": {
-    "confirmed_presentation_signatures": 27,
-    "registrations_in_confirmed_signatures": 39,
+    "confirmed_presentation_signatures": 31,
+    "registrations_in_confirmed_signatures": 43,
     "scope_note": "This is a resolved subset of reviewed cards, not a count for all 200 research rows and not yet a public DrugProduct count."
   },
   "resolved_signatures": [
@@ -215,6 +215,34 @@
         "UA/15957/01/01"
       ],
       "decision": "2.5% and 25 mg/g normalized to same concentration; three distinct registered named products"
+    },
+    {
+      "signature": "Ibuprofen | film-coated tablets | 200 mg",
+      "registrations": [
+        "UA/3304/01/01"
+      ],
+      "decision": "confirmed from official card; film-coated dosage form retained distinctly"
+    },
+    {
+      "signature": "Ibuprofen | capsules | 400 mg",
+      "registrations": [
+        "UA/11677/01/02"
+      ],
+      "decision": "confirmed from official card; separate strength-specific product from 200 mg capsules"
+    },
+    {
+      "signature": "Meloxicam | injection solution | 15 mg/1.5 ml",
+      "registrations": [
+        "UA/14916/01/01"
+      ],
+      "decision": "confirmed Movixicam branded presentation; retain brand identity"
+    },
+    {
+      "signature": "Diclofenac sodium | rectal suppositories | 100 mg",
+      "registrations": [
+        "UA/7239/01/01"
+      ],
+      "decision": "confirmed from official card; distinct dosage form"
     }
   ],
   "excluded_from_finished_drugproduct_count": [
@@ -231,22 +259,6 @@
   ],
   "unresolved_or_partial": [
     {
-      "registration_number": "UA/3304/01/01",
-      "reason": "dosage form is film-coated tablet, but strength is still not captured"
-    },
-    {
-      "registration_number": "UA/11677/01/02",
-      "reason": "form and strength not captured"
-    },
-    {
-      "registration_number": "UA/14916/01/01",
-      "reason": "meloxicam form and strength not captured"
-    },
-    {
-      "registration_number": "UA/7239/01/01",
-      "reason": "diclofenac form and strength not captured"
-    },
-    {
       "registration_number": "UA/16449/01/01",
       "reason": "API/substance record, excluded from finished DrugProduct count; status after 2026-11-29 needs recheck"
     }
@@ -255,7 +267,8 @@
     "The 26 presentation signatures are not 26 final catalogue DrugProducts: distinct named brands and product records may split a shared signature into multiple DrugProduct entities.",
     "A registration may cover multiple strengths (Farmak ibuprofen 200 mg and 400 mg); represent strength-specific DrugProducts under one registration where the source supports it.",
     "A different registration number is not itself proof of a different DrugProduct; compare form, strength, release and brand.",
-    "No product is published by this research report. publication_gate remains false."
+    "No product is published by this research report. publication_gate remains false.",
+    "A generic INN-like registered name is not automatically a protected brand; brand_id remains null unless a distinct marketed/trade name is evidenced."
   ],
   "publication_gate": {
     "ready": false,
