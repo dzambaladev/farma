@@ -10,8 +10,8 @@
     "uncertainty_rule": "if strength/form/release is missing, leave unresolved; do not infer."
   },
   "summary": {
-    "confirmed_presentation_signatures": 27,
-    "registrations_in_confirmed_signatures": 41,
+    "confirmed_presentation_signatures": 28,
+    "registrations_in_confirmed_signatures": 42,
     "scope_note": "This is a resolved subset of reviewed cards, not a count for all 200 research rows and not yet a public DrugProduct count."
   },
   "resolved_signatures": [
@@ -216,6 +216,13 @@
         "UA/15957/01/01"
       ],
       "decision": "2.5% and 25 mg/g normalized to same concentration; three distinct registered named products"
+    },
+    {
+      "signature": "Diclofenac sodium | rectal suppositories | 100 mg",
+      "registrations": [
+        "UA/7239/01/01"
+      ],
+      "decision": "confirmed from official card; distinct dosage form"
     }
   ],
   "excluded_from_finished_drugproduct_count": [
