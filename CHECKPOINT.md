@@ -95,7 +95,7 @@
 ## Analgesics verification pass 06 and first normalization — 2026-11-29
 
 - Closed the four remaining incomplete cards from identity-resolution pass 01 using official State Register product cards: UA/3304/01/01 = ibuprofen film-coated tablets 200 mg; UA/11677/01/02 = ibuprofen capsules 400 mg; UA/14916/01/01 = Movixicam injection solution 15 mg/1.5 ml; UA/7239/01/01 = diclofenac sodium rectal suppositories 100 mg.
-- Added `data/research/analgesics-verification-pass-06.json` and updated the identity-resolution report to pass 02. Four additional presentation signatures are confirmed; the four card-level gaps are closed.
+- Added `data/research/analgesics-verification-pass-06.json` and updated the identity-resolution report to pass 02. The four card-level gaps are closed; the identity report now contains 28 confirmed presentation signatures across 42 registration links (up from 27/39).
 - Added `data/products/analgesics.json` with 4 normalized DrugProducts, 3 Ingredients, 2 explicit Brands, 4 Registrations, 5 Package variants, 4 Sources, 4 registration-holder roles and 21 SourceAssertions. Generic registered names are not promoted to protected brands; `brand_id=null` where no distinct brand is evidenced.
 - The 200-row research queue remains a candidate inventory, not 200 unique medicines. Four normalized DrugProducts is the only current normalized count for this category. `publication_gate.ready=false`.
 
