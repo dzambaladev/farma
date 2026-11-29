@@ -1,0 +1,149 @@
+{
+  "dataset_id": "ukraine_analgesics_verification_log",
+  "pass": "04",
+  "observed_at": "2026-11-29",
+  "source": {
+    "publisher": "Державний реєстр лікарських засобів України",
+    "url": "https://drlz.moz.gov.ua/register/products/",
+    "accessed_at": "2026-11-29"
+  },
+  "scope": "Closure of selected missing presentation fields in pass 02. Facts are registration-level; no normalized DrugProduct entities created.",
+  "records": [
+    {
+      "inn": "Ibuprofen",
+      "registration_number": "UA/19458/01/01",
+      "name": "ІБУПРОФЕН",
+      "status": "Чинний",
+      "valid_to": "2027-10-07",
+      "holder": "ТОВ «ІНФАРМА Трейдінг»",
+      "url": "https://drlz.moz.gov.ua/register/product/27785",
+      "dosage_form": "капсули м'які",
+      "strength": "200 мг",
+      "presentation": "10 капсул у блістері; 1 або 2 блістери в пачці",
+      "atc": "M01AE01"
+    },
+    {
+      "inn": "Ibuprofen",
+      "registration_number": "UA/19458/01/02",
+      "name": "ІБУПРОФЕН",
+      "status": "Чинний",
+      "valid_to": "2027-10-07",
+      "holder": "ТОВ «ІНФАРМА Трейдінг»",
+      "url": "https://drlz.moz.gov.ua/register/product/27787",
+      "dosage_form": "капсули м'які",
+      "strength": "400 мг",
+      "presentation": "10 капсул у блістері; 1 або 2 блістери в пачці",
+      "atc": "M01AE01",
+      "note": "Paired registrations are different strengths and therefore separate DrugProduct variants; pack counts remain Package variants."
+    },
+    {
+      "inn": "Paracetamol",
+      "registration_number": "UA/11685/01/01",
+      "name": "ПАРАЦЕТАМОЛ",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "ТОВ «Корпорація «Здоров’я»",
+      "url": "https://drlz.moz.gov.ua/register/product/28727",
+      "dosage_form": "капсули",
+      "strength": "500 мг",
+      "presentation": "10 капсул у блістері; 1 або 2 блістери в коробці",
+      "atc": "N02BE01",
+      "note": "The earlier 500 mg capsule detail is confirmed for this specific registration."
+    },
+    {
+      "inn": "Paracetamol",
+      "registration_number": "UA/11685/01/02",
+      "name": "ПАРАЦЕТАМОЛ",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "ТОВ «Корпорація «Здоров’я»",
+      "url": "https://drlz.moz.gov.ua/register/product/28726",
+      "dosage_form": "капсули",
+      "strength": "325 мг",
+      "presentation": "10 капсул у блістері; 1 або 2 блістери в коробці",
+      "atc": "N02BE01",
+      "note": "Paired registrations differ in strength: 325 mg vs 500 mg; retain as separate DrugProduct variants."
+    },
+    {
+      "inn": "Paracetamol",
+      "registration_number": "UA/11525/01/01",
+      "name": "ПАРАЦЕТАМОЛ",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "ТОВ «ДКП «Фармацевтична фабрика»",
+      "url": "https://drlz.moz.gov.ua/register/product/28728",
+      "dosage_form": "сироп",
+      "strength": "120 мг/5 мл",
+      "presentation": "90 мл у банці з дозуючою скляночкою",
+      "atc": "N02BE01"
+    },
+    {
+      "inn": "Meloxicam",
+      "registration_number": "UA/18276/01/01",
+      "name": "МЕЛОКСИКАМ",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "АТ «Лубнифарм»",
+      "url": "https://drlz.moz.gov.ua/register/product/33217",
+      "dosage_form": "таблетки",
+      "strength": "7,5 мг",
+      "presentation": "10 таблеток у блістері; 1 або 2 блістери в пачці",
+      "atc": "M01AC06"
+    },
+    {
+      "inn": "Diclofenac sodium",
+      "registration_number": "UA/0708/01/01",
+      "name": "ДИКЛОФЕНАК",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "ПрАТ «Хімфармзавод «Червона Зірка»",
+      "url": "https://drlz.moz.gov.ua/register/product/34453",
+      "dosage_form": "таблетки",
+      "strength": "50 мг",
+      "presentation": "10 таблеток у блістері; упаковки с 1, 3 или 10 блистерами; также listing без пачки",
+      "atc": "M01AB05"
+    },
+    {
+      "inn": "Diclofenac sodium",
+      "registration_number": "UA/0708/02/01",
+      "name": "ДИКЛОФЕНАК",
+      "status": "Чинний",
+      "valid_to": "Безстроково",
+      "holder": "ПрАТ «Хімфармзавод «Червона Зірка»",
+      "url": "https://drlz.moz.gov.ua/register/product/36040",
+      "dosage_form": "гель",
+      "strength": "10 мг/г",
+      "presentation": "40 г у тубі; 1 туба в пачці",
+      "atc": "M01AB05"
+    },
+    {
+      "inn": "Diclofenac sodium",
+      "registration_number": "UA/19686/01/01",
+      "name": "ДИКЛОФЕНАК",
+      "status": "Чинний",
+      "valid_to": "2027-10-07",
+      "holder": "АТ «Лубнифарм»",
+      "url": "https://drlz.moz.gov.ua/register/product/36161",
+      "dosage_form": null,
+      "strength": null,
+      "missing": [
+        "dosage form",
+        "strength",
+        "presentation"
+      ],
+      "note": "Current search extract confirms active status, holder and INN only; do not infer dosage form."
+    }
+  ],
+  "identity_notes": [
+    "Ibuprofen UA/19458/01/01 (200 mg soft capsules) and UA/19458/01/02 (400 mg soft capsules) are separate strength-specific DrugProducts; package counts are not separate products.",
+    "Paracetamol UA/11685/01/02 (325 mg capsules) and UA/11685/01/01 (500 mg capsules) are separate strength-specific DrugProducts.",
+    "Diclofenac UA/0708/01/01 (50 mg tablets) and UA/0708/02/01 (10 mg/g gel) are distinct dosage-form products.",
+    "Paracetamol UA/11525/01/01 is syrup 120 mg/5 ml, not a tablet candidate.",
+    "Meloxicam UA/18276/01/01 is 7.5 mg tablets; the 1- and 2-blister packs are packaging variants."
+  ],
+  "normalization_gate": {
+    "normalized_drug_products_added": 0,
+    "publication_ready": false,
+    "reason": "This pass closes several presentation fields but is still an evidence log. Full entity graph and source assertions are not yet created."
+  }
+}
