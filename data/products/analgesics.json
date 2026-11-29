@@ -161,20 +161,32 @@
       "registration_id": "UA/11677/01/02",
       "packages": [
         {
-          "id": "ibuprofen_zdorovya_400mg_capsule_package_1",
-          "package_description_original": "10 капсул у блістері; 1 або 2 блістери в коробці",
-          "quantity": null,
+          "id": "ibuprofen_zdorovya_400mg_capsule_pack_10",
+          "package_description_original": "10 капсул у блістері; 1 блістер у коробці",
+          "quantity": 10,
           "unit": "capsules",
           "container_content": null,
           "source_assertion_ids": [
-            "a-analgesic-2-package"
+            "a-analgesic-2-package-10"
+          ]
+        },
+        {
+          "id": "ibuprofen_zdorovya_400mg_capsule_pack_20",
+          "package_description_original": "10 капсул у блістері; 2 блістери в коробці",
+          "quantity": 20,
+          "unit": "capsules",
+          "container_content": null,
+          "source_assertion_ids": [
+            "a-analgesic-2-package-20"
           ]
         }
       ],
       "source_assertion_ids": [
         "a-analgesic-2-identity",
         "a-analgesic-2-strength",
-        "a-analgesic-2-package"
+        "a-analgesic-2-package",
+        "a-analgesic-2-package-10",
+        "a-analgesic-2-package-20"
       ]
     },
     {
@@ -228,12 +240,12 @@
           "ingredient_id": "ingredient_diclofenac",
           "role": "active",
           "strength": {
-            "active_moiety_value": 100,
-            "active_moiety_unit": "mg",
+            "active_moiety_value": null,
+            "active_moiety_unit": null,
             "salt_or_ester_name": "Диклофенак натрій",
-            "salt_or_ester_value": null,
-            "salt_or_ester_unit": null,
-            "strength_expression_original": "100 мг",
+            "salt_or_ester_value": 100,
+            "salt_or_ester_unit": "mg",
+            "strength_expression_original": "0,1 г",
             "basis": "per_suppository",
             "source_assertion_ids": [
               "a-analgesic-4-strength"
@@ -241,7 +253,7 @@
           }
         }
       ],
-      "strength_expression_original": "100 мг",
+      "strength_expression_original": "0,1 г",
       "dosage_form_original": "супозиторії ректальні",
       "route": "rectal",
       "registration_id": "UA/7239/01/01",
@@ -483,12 +495,12 @@
       "notes": ""
     },
     {
-      "id": "a-analgesic-2-package",
+      "id": "a-analgesic-2-package-10",
       "subject_entity_id": "ibuprofen_zdorovya_400mg_capsule",
       "predicate": "package_configuration",
       "value": {
-        "package_description_original": "10 капсул у блістері; 1 або 2 блістери в коробці",
-        "quantity": null,
+        "package_description_original": "10 капсул у блістері; 1 блістер у коробці",
+        "quantity": 10,
         "unit": "capsules",
         "container_content": null
       },
@@ -619,9 +631,12 @@
       "predicate": "ingredient_strength_component",
       "value": {
         "ingredient_id": "ingredient_diclofenac",
-        "active_moiety_value": 100,
-        "active_moiety_unit": "mg",
-        "strength_expression_original": "100 мг",
+        "active_moiety_value": null,
+        "active_moiety_unit": null,
+        "salt_or_ester_name": "Диклофенак натрій",
+        "salt_or_ester_value": 100,
+        "salt_or_ester_unit": "mg",
+        "strength_expression_original": "0,1 г",
         "basis": "per_suppository"
       },
       "source_id": "source-drlz-23445",
@@ -667,6 +682,22 @@
       "value": "Приватне акціонерне товариство «Лекхім-Харків»",
       "source_id": "source-drlz-23445",
       "source_locator": "Registration holder",
+      "observed_at": "2026-11-29",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "id": "a-analgesic-2-package-20",
+      "subject_entity_id": "ibuprofen_zdorovya_400mg_capsule",
+      "predicate": "package_configuration",
+      "value": {
+        "package_description_original": "10 капсул у блістері; 2 блістери в коробці",
+        "quantity": 20,
+        "unit": "capsules",
+        "container_content": null
+      },
+      "source_id": "source-drlz-27797",
+      "source_locator": "Description of packaging",
       "observed_at": "2026-11-29",
       "confidence": "high",
       "notes": ""
