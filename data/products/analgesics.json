@@ -1,0 +1,675 @@
+{
+  "dataset_id": "ukraine_analgesics_initial_normalized",
+  "version": "0.1.0",
+  "observed_at": "2026-11-29",
+  "status": "research_draft_not_for_publication",
+  "scope": "Internal normalized sample of four analgesic/antipyretic DrugProducts confirmed in the Ukrainian State Register. Informational catalogue data only; not a prescribing or substitution recommendation.",
+  "ingredients": [
+    {
+      "id": "ingredient_ibuprofen",
+      "preferred_name": "Ibuprofen",
+      "name_uk": "ібупрофен"
+    },
+    {
+      "id": "ingredient_meloxicam",
+      "preferred_name": "Meloxicam",
+      "name_uk": "мелоксикам"
+    },
+    {
+      "id": "ingredient_diclofenac",
+      "preferred_name": "Diclofenac",
+      "name_uk": "диклофенак",
+      "registered_chemical_forms": [
+        "Диклофенак натрій"
+      ]
+    }
+  ],
+  "brands": [
+    {
+      "id": "brand_ibuprofen_zdorovya",
+      "name": "ІБУПРОФЕН-ЗДОРОВ’Я",
+      "normalized_name": "ІБУПРОФЕН-ЗДОРОВ’Я",
+      "trademark_symbol": null
+    },
+    {
+      "id": "brand_movixicam",
+      "name": "МОВІКСИКАМ®",
+      "normalized_name": "МОВІКСИКАМ",
+      "trademark_symbol": "®"
+    }
+  ],
+  "organizations": [
+    {
+      "id": "org_borshchahivskyi_chempharm",
+      "name": "Публічне акціонерне товариство «Науково-виробничий центр «Борщагівський хіміко-фармацевтичний завод»"
+    },
+    {
+      "id": "org_corporation_zdorovya",
+      "name": "ТОВ «Корпорація «Здоров’я»"
+    },
+    {
+      "id": "org_movi_health_gmbh",
+      "name": "Мові Хелс ГмбХ"
+    },
+    {
+      "id": "org_lekhim_kharkiv",
+      "name": "Приватне акціонерне товариство «Лекхім-Харків»"
+    }
+  ],
+  "organization_roles": [
+    {
+      "organization_id": "org_borshchahivskyi_chempharm",
+      "role": "registration_holder",
+      "related_entity_id": "UA/3304/01/01",
+      "source_assertion_ids": [
+        "a-analgesic-1-holder"
+      ]
+    },
+    {
+      "organization_id": "org_corporation_zdorovya",
+      "role": "registration_holder",
+      "related_entity_id": "UA/11677/01/02",
+      "source_assertion_ids": [
+        "a-analgesic-2-holder"
+      ]
+    },
+    {
+      "organization_id": "org_movi_health_gmbh",
+      "role": "registration_holder",
+      "related_entity_id": "UA/14916/01/01",
+      "source_assertion_ids": [
+        "a-analgesic-3-holder"
+      ]
+    },
+    {
+      "organization_id": "org_lekhim_kharkiv",
+      "role": "registration_holder",
+      "related_entity_id": "UA/7239/01/01",
+      "source_assertion_ids": [
+        "a-analgesic-4-holder"
+      ]
+    }
+  ],
+  "drug_products": [
+    {
+      "id": "ibuprofen_borshchahivskyi_200mg_film_coated_tablet",
+      "brand_id": null,
+      "ingredients": [
+        {
+          "ingredient_id": "ingredient_ibuprofen",
+          "role": "active",
+          "strength": {
+            "active_moiety_value": 200,
+            "active_moiety_unit": "mg",
+            "salt_or_ester_name": null,
+            "salt_or_ester_value": null,
+            "salt_or_ester_unit": null,
+            "strength_expression_original": "200 мг",
+            "basis": "per_tablet",
+            "source_assertion_ids": [
+              "a-analgesic-1-strength"
+            ]
+          }
+        }
+      ],
+      "strength_expression_original": "200 мг",
+      "dosage_form_original": "таблетки, вкриті плівковою оболонкою",
+      "route": null,
+      "registration_id": "UA/3304/01/01",
+      "packages": [
+        {
+          "id": "ibuprofen_borshchahivskyi_200mg_film_coated_tablet_package_1",
+          "package_description_original": "10 таблеток у блістері; 5 блістерів у пачці",
+          "quantity": 50,
+          "unit": "tablets",
+          "container_content": null,
+          "source_assertion_ids": [
+            "a-analgesic-1-package"
+          ]
+        }
+      ],
+      "source_assertion_ids": [
+        "a-analgesic-1-identity",
+        "a-analgesic-1-strength",
+        "a-analgesic-1-package"
+      ]
+    },
+    {
+      "id": "ibuprofen_zdorovya_400mg_capsule",
+      "brand_id": "brand_ibuprofen_zdorovya",
+      "ingredients": [
+        {
+          "ingredient_id": "ingredient_ibuprofen",
+          "role": "active",
+          "strength": {
+            "active_moiety_value": 400,
+            "active_moiety_unit": "mg",
+            "salt_or_ester_name": null,
+            "salt_or_ester_value": null,
+            "salt_or_ester_unit": null,
+            "strength_expression_original": "400 мг",
+            "basis": "per_capsule",
+            "source_assertion_ids": [
+              "a-analgesic-2-strength"
+            ]
+          }
+        }
+      ],
+      "strength_expression_original": "400 мг",
+      "dosage_form_original": "капсули",
+      "route": null,
+      "registration_id": "UA/11677/01/02",
+      "packages": [
+        {
+          "id": "ibuprofen_zdorovya_400mg_capsule_package_1",
+          "package_description_original": "10 капсул у блістері; 1 або 2 блістери в коробці",
+          "quantity": null,
+          "unit": "capsules",
+          "container_content": null,
+          "source_assertion_ids": [
+            "a-analgesic-2-package"
+          ]
+        }
+      ],
+      "source_assertion_ids": [
+        "a-analgesic-2-identity",
+        "a-analgesic-2-strength",
+        "a-analgesic-2-package"
+      ]
+    },
+    {
+      "id": "movixicam_meloxicam_15mg_1_5ml_injection",
+      "brand_id": "brand_movixicam",
+      "ingredients": [
+        {
+          "ingredient_id": "ingredient_meloxicam",
+          "role": "active",
+          "strength": {
+            "active_moiety_value": 15,
+            "active_moiety_unit": "mg",
+            "salt_or_ester_name": null,
+            "salt_or_ester_value": null,
+            "salt_or_ester_unit": null,
+            "strength_expression_original": "15 мг/1,5 мл",
+            "basis": "per_1_5_ml",
+            "source_assertion_ids": [
+              "a-analgesic-3-strength"
+            ]
+          }
+        }
+      ],
+      "strength_expression_original": "15 мг/1,5 мл",
+      "dosage_form_original": "розчин для ін’єкцій",
+      "route": "injection",
+      "registration_id": "UA/14916/01/01",
+      "packages": [
+        {
+          "id": "movixicam_meloxicam_15mg_1_5ml_injection_package_1",
+          "package_description_original": "1,5 мл в ампулі; 5 ампул у пластиковому контейнері в картонній коробці",
+          "quantity": 5,
+          "unit": "ampoules",
+          "container_content": null,
+          "source_assertion_ids": [
+            "a-analgesic-3-package"
+          ]
+        }
+      ],
+      "source_assertion_ids": [
+        "a-analgesic-3-identity",
+        "a-analgesic-3-strength",
+        "a-analgesic-3-package"
+      ]
+    },
+    {
+      "id": "diclofenac_100mg_rectal_suppository",
+      "brand_id": null,
+      "ingredients": [
+        {
+          "ingredient_id": "ingredient_diclofenac",
+          "role": "active",
+          "strength": {
+            "active_moiety_value": 100,
+            "active_moiety_unit": "mg",
+            "salt_or_ester_name": "Диклофенак натрій",
+            "salt_or_ester_value": null,
+            "salt_or_ester_unit": null,
+            "strength_expression_original": "100 мг",
+            "basis": "per_suppository",
+            "source_assertion_ids": [
+              "a-analgesic-4-strength"
+            ]
+          }
+        }
+      ],
+      "strength_expression_original": "100 мг",
+      "dosage_form_original": "супозиторії ректальні",
+      "route": "rectal",
+      "registration_id": "UA/7239/01/01",
+      "packages": [
+        {
+          "id": "diclofenac_100mg_rectal_suppository_package_1",
+          "package_description_original": "5 супозиторіїв у блістері; 2 блістери в пачці",
+          "quantity": 10,
+          "unit": "suppositories",
+          "container_content": null,
+          "source_assertion_ids": [
+            "a-analgesic-4-package"
+          ]
+        }
+      ],
+      "source_assertion_ids": [
+        "a-analgesic-4-identity",
+        "a-analgesic-4-strength",
+        "a-analgesic-4-package"
+      ]
+    }
+  ],
+  "registrations": [
+    {
+      "id": "UA/3304/01/01",
+      "product_id": "ibuprofen_borshchahivskyi_200mg_film_coated_tablet",
+      "country": "Ukraine",
+      "registration_number": "UA/3304/01/01",
+      "registered_name_original": "ІБУПРОФЕН",
+      "status_as_reported": "Чинний",
+      "valid_from_as_reported": null,
+      "valid_to_as_reported": "Безстроково",
+      "observed_at": "2026-11-29",
+      "source_assertion_ids": [
+        "a-analgesic-1-registration"
+      ],
+      "source_id": "source-drlz-27793",
+      "status_note": "Current status and registration holder as displayed by the official register card on 2026-11-29."
+    },
+    {
+      "id": "UA/11677/01/02",
+      "product_id": "ibuprofen_zdorovya_400mg_capsule",
+      "country": "Ukraine",
+      "registration_number": "UA/11677/01/02",
+      "registered_name_original": "ІБУПРОФЕН-ЗДОРОВ’Я",
+      "status_as_reported": "Чинний",
+      "valid_from_as_reported": null,
+      "valid_to_as_reported": "Безстроково",
+      "observed_at": "2026-11-29",
+      "source_assertion_ids": [
+        "a-analgesic-2-registration"
+      ],
+      "source_id": "source-drlz-27797",
+      "status_note": "Current status and registration holder as displayed by the official register card on 2026-11-29."
+    },
+    {
+      "id": "UA/14916/01/01",
+      "product_id": "movixicam_meloxicam_15mg_1_5ml_injection",
+      "country": "Ukraine",
+      "registration_number": "UA/14916/01/01",
+      "registered_name_original": "МОВІКСИКАМ®",
+      "status_as_reported": "Чинний",
+      "valid_from_as_reported": null,
+      "valid_to_as_reported": "Безстроково",
+      "observed_at": "2026-11-29",
+      "source_assertion_ids": [
+        "a-analgesic-3-registration"
+      ],
+      "source_id": "source-drlz-24766",
+      "status_note": "Current status and registration holder as displayed by the official register card on 2026-11-29."
+    },
+    {
+      "id": "UA/7239/01/01",
+      "product_id": "diclofenac_100mg_rectal_suppository",
+      "country": "Ukraine",
+      "registration_number": "UA/7239/01/01",
+      "registered_name_original": "ДИКЛОФЕНАК",
+      "status_as_reported": "Чинний",
+      "valid_from_as_reported": null,
+      "valid_to_as_reported": "Безстроково",
+      "observed_at": "2026-11-29",
+      "source_assertion_ids": [
+        "a-analgesic-4-registration"
+      ],
+      "source_id": "source-drlz-23445",
+      "status_note": "Current status and registration holder as displayed by the official register card on 2026-11-29."
+    }
+  ],
+  "sources": [
+    {
+      "id": "source-drlz-27793",
+      "publisher": "Державний реєстр лікарських засобів України",
+      "title": "ІБУПРОФЕН — UA/3304/01/01",
+      "url": "https://drlz.moz.gov.ua/register/product/27793",
+      "type": "official_state_register",
+      "accessed_at": "2026-11-29"
+    },
+    {
+      "id": "source-drlz-27797",
+      "publisher": "Державний реєстр лікарських засобів України",
+      "title": "ІБУПРОФЕН-ЗДОРОВ’Я — UA/11677/01/02",
+      "url": "https://drlz.moz.gov.ua/register/product/27797",
+      "type": "official_state_register",
+      "accessed_at": "2026-11-29"
+    },
+    {
+      "id": "source-drlz-24766",
+      "publisher": "Державний реєстр лікарських засобів України",
+      "title": "МОВІКСИКАМ® — UA/14916/01/01",
+      "url": "https://drlz.moz.gov.ua/register/product/24766",
+      "type": "official_state_register",
+      "accessed_at": "2026-11-29"
+    },
+    {
+      "id": "source-drlz-23445",
+      "publisher": "Державний реєстр лікарських засобів України",
+      "title": "ДИКЛОФЕНАК — UA/7239/01/01",
+      "url": "https://drlz.moz.gov.ua/register/product/23445",
+      "type": "official_state_register",
+      "accessed_at": "2026-11-29"
+    }
+  ],
+  "unresolved": [
+    "Brand identifiers remain null for generic INN-style registered names ІБУПРОФЕН and ДИКЛОФЕНАК; no protected brand is inferred.",
+    "The registry page does not expose all formulation excipients or full instruction details in the captured card extract; no such fields are asserted.",
+    "Ibuprofen capsule and tablet product identity is based on exact dosage form and strength; packaging variants have not been exhaustively enumerated beyond the card descriptions."
+  ],
+  "publication_gate": {
+    "ready": false,
+    "reason": "Initial four-product normalized sample only; category queue remains incomplete and requires independent schema/link validation, broader candidate review and publication review.",
+    "permitted_use": "Internal model validation only."
+  },
+  "source_assertions": [
+    {
+      "id": "a-analgesic-1-identity",
+      "subject_entity_id": "ibuprofen_borshchahivskyi_200mg_film_coated_tablet",
+      "predicate": "product_identity",
+      "value": {
+        "registered_name": "ІБУПРОФЕН",
+        "strength_expression_original": "200 мг",
+        "dosage_form_original": "таблетки, вкриті плівковою оболонкою",
+        "registration_number": "UA/3304/01/01"
+      },
+      "source_id": "source-drlz-27793",
+      "source_locator": "Registered product name, active ingredient, strength and dosage form",
+      "observed_at": "2026-11-29",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "id": "a-analgesic-1-strength",
+      "subject_entity_id": "ibuprofen_borshchahivskyi_200mg_film_coated_tablet",
+      "predicate": "ingredient_strength_component",
+      "value": {
+        "ingredient_id": "ingredient_ibuprofen",
+        "active_moiety_value": 200,
+        "active_moiety_unit": "mg",
+        "strength_expression_original": "200 мг",
+        "basis": "per_tablet"
+      },
+      "source_id": "source-drlz-27793",
+      "source_locator": "Registered presentation / strength",
+      "observed_at": "2026-11-29",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "id": "a-analgesic-1-package",
+      "subject_entity_id": "ibuprofen_borshchahivskyi_200mg_film_coated_tablet",
+      "predicate": "package_configuration",
+      "value": {
+        "package_description_original": "10 таблеток у блістері; 5 блістерів у пачці",
+        "quantity": 50,
+        "unit": "tablets",
+        "container_content": null
+      },
+      "source_id": "source-drlz-27793",
+      "source_locator": "Description of packaging",
+      "observed_at": "2026-11-29",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "id": "a-analgesic-1-registration",
+      "subject_entity_id": "UA/3304/01/01",
+      "predicate": "registration_record",
+      "value": {
+        "status_as_reported": "Чинний",
+        "valid_to_as_reported": "Безстроково"
+      },
+      "source_id": "source-drlz-27793",
+      "source_locator": "Registration status and validity",
+      "observed_at": "2026-11-29",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "id": "a-analgesic-1-holder",
+      "subject_entity_id": "UA/3304/01/01",
+      "predicate": "registration_holder",
+      "value": "Публічне акціонерне товариство «Науково-виробничий центр «Борщагівський хіміко-фармацевтичний завод»",
+      "source_id": "source-drlz-27793",
+      "source_locator": "Registration holder",
+      "observed_at": "2026-11-29",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "id": "a-analgesic-2-identity",
+      "subject_entity_id": "ibuprofen_zdorovya_400mg_capsule",
+      "predicate": "product_identity",
+      "value": {
+        "registered_name": "ІБУПРОФЕН-ЗДОРОВ’Я",
+        "strength_expression_original": "400 мг",
+        "dosage_form_original": "капсули",
+        "registration_number": "UA/11677/01/02"
+      },
+      "source_id": "source-drlz-27797",
+      "source_locator": "Registered product name, active ingredient, strength and dosage form",
+      "observed_at": "2026-11-29",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "id": "a-analgesic-2-strength",
+      "subject_entity_id": "ibuprofen_zdorovya_400mg_capsule",
+      "predicate": "ingredient_strength_component",
+      "value": {
+        "ingredient_id": "ingredient_ibuprofen",
+        "active_moiety_value": 400,
+        "active_moiety_unit": "mg",
+        "strength_expression_original": "400 мг",
+        "basis": "per_capsule"
+      },
+      "source_id": "source-drlz-27797",
+      "source_locator": "Registered presentation / strength",
+      "observed_at": "2026-11-29",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "id": "a-analgesic-2-package",
+      "subject_entity_id": "ibuprofen_zdorovya_400mg_capsule",
+      "predicate": "package_configuration",
+      "value": {
+        "package_description_original": "10 капсул у блістері; 1 або 2 блістери в коробці",
+        "quantity": null,
+        "unit": "capsules",
+        "container_content": null
+      },
+      "source_id": "source-drlz-27797",
+      "source_locator": "Description of packaging",
+      "observed_at": "2026-11-29",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "id": "a-analgesic-2-registration",
+      "subject_entity_id": "UA/11677/01/02",
+      "predicate": "registration_record",
+      "value": {
+        "status_as_reported": "Чинний",
+        "valid_to_as_reported": "Безстроково"
+      },
+      "source_id": "source-drlz-27797",
+      "source_locator": "Registration status and validity",
+      "observed_at": "2026-11-29",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "id": "a-analgesic-2-holder",
+      "subject_entity_id": "UA/11677/01/02",
+      "predicate": "registration_holder",
+      "value": "ТОВ «Корпорація «Здоров’я»",
+      "source_id": "source-drlz-27797",
+      "source_locator": "Registration holder",
+      "observed_at": "2026-11-29",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "id": "a-analgesic-3-identity",
+      "subject_entity_id": "movixicam_meloxicam_15mg_1_5ml_injection",
+      "predicate": "product_identity",
+      "value": {
+        "registered_name": "МОВІКСИКАМ®",
+        "strength_expression_original": "15 мг/1,5 мл",
+        "dosage_form_original": "розчин для ін’єкцій",
+        "registration_number": "UA/14916/01/01"
+      },
+      "source_id": "source-drlz-24766",
+      "source_locator": "Registered product name, active ingredient, strength and dosage form",
+      "observed_at": "2026-11-29",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "id": "a-analgesic-3-strength",
+      "subject_entity_id": "movixicam_meloxicam_15mg_1_5ml_injection",
+      "predicate": "ingredient_strength_component",
+      "value": {
+        "ingredient_id": "ingredient_meloxicam",
+        "active_moiety_value": 15,
+        "active_moiety_unit": "mg",
+        "strength_expression_original": "15 мг/1,5 мл",
+        "basis": "per_1_5_ml"
+      },
+      "source_id": "source-drlz-24766",
+      "source_locator": "Registered presentation / strength",
+      "observed_at": "2026-11-29",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "id": "a-analgesic-3-package",
+      "subject_entity_id": "movixicam_meloxicam_15mg_1_5ml_injection",
+      "predicate": "package_configuration",
+      "value": {
+        "package_description_original": "1,5 мл в ампулі; 5 ампул у пластиковому контейнері в картонній коробці",
+        "quantity": 5,
+        "unit": "ampoules",
+        "container_content": null
+      },
+      "source_id": "source-drlz-24766",
+      "source_locator": "Description of packaging",
+      "observed_at": "2026-11-29",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "id": "a-analgesic-3-registration",
+      "subject_entity_id": "UA/14916/01/01",
+      "predicate": "registration_record",
+      "value": {
+        "status_as_reported": "Чинний",
+        "valid_to_as_reported": "Безстроково"
+      },
+      "source_id": "source-drlz-24766",
+      "source_locator": "Registration status and validity",
+      "observed_at": "2026-11-29",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "id": "a-analgesic-3-holder",
+      "subject_entity_id": "UA/14916/01/01",
+      "predicate": "registration_holder",
+      "value": "Мові Хелс ГмбХ",
+      "source_id": "source-drlz-24766",
+      "source_locator": "Registration holder",
+      "observed_at": "2026-11-29",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "id": "a-analgesic-4-identity",
+      "subject_entity_id": "diclofenac_100mg_rectal_suppository",
+      "predicate": "product_identity",
+      "value": {
+        "registered_name": "ДИКЛОФЕНАК",
+        "strength_expression_original": "100 мг",
+        "dosage_form_original": "супозиторії ректальні",
+        "registration_number": "UA/7239/01/01"
+      },
+      "source_id": "source-drlz-23445",
+      "source_locator": "Registered product name, active ingredient, strength and dosage form",
+      "observed_at": "2026-11-29",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "id": "a-analgesic-4-strength",
+      "subject_entity_id": "diclofenac_100mg_rectal_suppository",
+      "predicate": "ingredient_strength_component",
+      "value": {
+        "ingredient_id": "ingredient_diclofenac",
+        "active_moiety_value": 100,
+        "active_moiety_unit": "mg",
+        "strength_expression_original": "100 мг",
+        "basis": "per_suppository"
+      },
+      "source_id": "source-drlz-23445",
+      "source_locator": "Registered presentation / strength",
+      "observed_at": "2026-11-29",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "id": "a-analgesic-4-package",
+      "subject_entity_id": "diclofenac_100mg_rectal_suppository",
+      "predicate": "package_configuration",
+      "value": {
+        "package_description_original": "5 супозиторіїв у блістері; 2 блістери в пачці",
+        "quantity": 10,
+        "unit": "suppositories",
+        "container_content": null
+      },
+      "source_id": "source-drlz-23445",
+      "source_locator": "Description of packaging",
+      "observed_at": "2026-11-29",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "id": "a-analgesic-4-registration",
+      "subject_entity_id": "UA/7239/01/01",
+      "predicate": "registration_record",
+      "value": {
+        "status_as_reported": "Чинний",
+        "valid_to_as_reported": "Безстроково"
+      },
+      "source_id": "source-drlz-23445",
+      "source_locator": "Registration status and validity",
+      "observed_at": "2026-11-29",
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "id": "a-analgesic-4-holder",
+      "subject_entity_id": "UA/7239/01/01",
+      "predicate": "registration_holder",
+      "value": "Приватне акціонерне товариство «Лекхім-Харків»",
+      "source_id": "source-drlz-23445",
+      "source_locator": "Registration holder",
+      "observed_at": "2026-11-29",
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}
