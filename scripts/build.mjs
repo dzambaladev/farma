@@ -6,7 +6,23 @@ fs.mkdirSync(out,{recursive:true});
 const dataDir=path.join(root,"data","products");
 const files=fs.readdirSync(dataDir).filter(x=>x.endsWith(".json"));
 const datasets=files.map(f=>JSON.parse(fs.readFileSync(path.join(dataDir,f),"utf8")));
-const products=datasets.flatMap(d=>d.drug_products||[]);
+const publicationPath=path.join(root,"data","publication.json");
+if(!fs.existsSync(publicationPath))throw new Error("Missing data/publication.json; refusing to publish without an explicit product allowlist.");
+const publication=JSON.parse(fs.readFileSync(publicationPath,"utf8"));
+if(!Array.isArray(publication.public_product_ids)||publication.public_product_ids.length===0)throw new Error("data/publication.json must contain a non-empty public_product_ids array.");
+const allProducts=datasets.flatMap(d=>d.drug_products||[]);
+const allProductIdList=allProducts.map(p=>p.id);
+if(allProductIdList.some(id=>typeof id!=="string"||!id.trim()))throw new Error("Every DrugProduct must have a non-empty string ID.");
+if(new Set(allProductIdList).size!==allProductIdList.length)throw new Error("Duplicate DrugProduct ID across datasets; refusing to publish.");
+const allProductIds=new Set(allProductIdList);
+const allowlist=publication.public_product_ids;
+if(!allowlist.every(id=>typeof id==="string"&&id.trim()))throw new Error("Every public_product_ids entry must be a non-empty string.");
+if(new Set(allowlist).size!==allowlist.length)throw new Error("Duplicate product ID in data/publication.json.");
+const unknownIds=allowlist.filter(id=>!allProductIds.has(id));
+if(unknownIds.length)throw new Error("Unknown product IDs in publication allowlist: "+unknownIds.join(", "));
+const publicProductIds=new Set(allowlist);
+const products=allProducts.filter(p=>publicProductIds.has(p.id));
+const usedIngredientIds=new Set(products.flatMap(p=>(p.ingredients||[]).map(i=>i.ingredient_id)));
 const ingredients=new Map(),brands=new Map(),sources=new Map();
 for(const d of datasets){
  for(const x of d.ingredients||[])ingredients.set(x.id,x);
@@ -41,6 +57,7 @@ for(const p of products){
 }
 function sourcesMap(id){return sources.get(id)}
 for(const [id,ing] of ingredients){
+ if(!usedIngredientIds.has(id))continue;
  const related=products.filter(p=>(p.ingredients||[]).some(x=>x.ingredient_id===id));
  const title=ing.preferred_name||ing.name_uk||id;
  const body=`<main class="wrap page"><div class="breadcrumbs"><a href="/">Головна</a> / Діючі речовини</div><h1>${esc(title)}</h1><p class="lead">Довідкова сторінка діючої речовини. Нижче наведені варіанти продуктів, у складі яких вона зазначена в каталозі.</p><section class="panel"><h2>Препарати в каталозі</h2><div class="grid">${related.map(p=>'<article class="item"><h3><a href="'+productUrl(p)+'">'+esc(productName(p))+'</a></h3><div class="muted">'+esc(p.dosage_form_original||"")+'</div></article>').join("")||'<p class="muted">Поки немає пов’язаних препаратів.</p>'}</div></section><p class="notice">Наявність спільної діючої речовини сама по собі не є рекомендацією щодо взаємозаміни.</p></main>`;
@@ -51,5 +68,5 @@ const home=`<main><section class="hero"><div class="wrap"><h1>Знайти лі�
 writePage("/","Farma — каталог лікарських препаратів","Незалежний інформаційний каталог лікарських препаратів України з пошуком за назвою та діючою речовиною.",home);
 fs.writeFileSync(path.join(out,"search-index.json"),JSON.stringify(searchIndex,null,2));
 fs.writeFileSync(path.join(out,"robots.txt"),"User-agent: *\nAllow: /\n");
-console.log("Built",products.length,"drug pages and",ingredients.size,"ingredient pages.");
+console.log("Built",products.length,"drug pages and",usedIngredientIds.size,"ingredient pages.");
 

@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0",
+  "policy": "Explicit product-level publication allowlist. Dataset status and publication_gate metadata do not implicitly publish or suppress individual products.",
+  "public_product_ids": [
+    "viagra_25mg_film_coated_tablet",
+    "viagra_50mg_film_coated_tablet",
+    "viagra_100mg_film_coated_tablet",
+    "amoxiclav_suspension_250_62_5_per_5ml",
+    "amoxiclav_2x_tablet_500_125",
+    "amoxiclav_2x_tablet_875_125",
+    "amoxiclav_quiktab_tablet_500_125",
+    "amoxiclav_2s_suspension_400_57_per_5ml"
+  ],
+  "excluded_datasets": [
+    "analgesics.json"
+  ],
+  "notes": "The existing Viagra and Amoxiclav beta pages are explicitly retained. The analgesics research dataset remains excluded until a separate publication review and allowlist update."
+}
