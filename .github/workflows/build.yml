@@ -15,10 +15,37 @@ jobs:
         with:
           node-version: 24
       - run: npm run build
-      - name: Verify generated pages
+      - name: Verify publication boundary and generated pages
         run: |
           test -f dist/index.html
           test -f dist/search-index.json
           test -f dist/robots.txt
-          find dist/drug -name index.html | grep .
-          find dist/ingredient -name index.html | grep .
+          test "$(find dist/drug -name index.html | wc -l)" -eq 8
+          test "$(find dist/ingredient -name index.html | wc -l)" -eq 3
+          grep -q 'noindex,nofollow' dist/index.html
+          grep -q 'Allow: /' dist/robots.txt
+          node --input-type=module <<'NODE'
+          import fs from "node:fs";
+          const publication = JSON.parse(fs.readFileSync("data/publication.json", "utf8"));
+          const index = JSON.parse(fs.readFileSync("dist/search-index.json", "utf8"));
+          const blocked = [
+            "ibuprofen_borshchahivskyi_200mg_film_coated_tablet",
+            "ibuprofen_zdorovya_400mg_capsule",
+            "movixicam_meloxicam_15mg_1_5ml_injection",
+            "diclofenac_100mg_rectal_suppository"
+          ];
+          if (index.length !== 11) throw new Error(`Expected 11 search entries (8 products + 3 ingredients), got ${index.length}`);
+          for (const id of publication.public_product_ids) {
+            const slug = id.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+            const page = `dist/drug/${slug}/index.html`;
+            if (!fs.existsSync(page)) throw new Error(`Missing allowlisted product page: ${id}`);
+            const html = fs.readFileSync(page, "utf8");
+            if (!html.includes('name="robots" content="noindex,nofollow"')) throw new Error(`Missing noindex on ${id}`);
+            if (!/href="https?:\\/\\//.test(html)) throw new Error(`No external source link rendered for ${id}`);
+            if (!index.some(entry => entry.search?.includes(id))) throw new Error(`Missing allowlisted product from search index: ${id}`);
+          }
+          for (const id of blocked) {
+            if (index.some(entry => entry.search?.includes(id))) throw new Error(`Research product leaked into search index: ${id}`);
+          }
+          console.log("Publication boundary verified: 8 products, 3 ingredients; analgesics excluded.");
+          NODE
