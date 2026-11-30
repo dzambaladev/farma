@@ -41,7 +41,7 @@ jobs:
             if (!fs.existsSync(page)) throw new Error(`Missing allowlisted product page: ${id}`);
             const html = fs.readFileSync(page, "utf8");
             if (!html.includes('name="robots" content="noindex,nofollow"')) throw new Error(`Missing noindex on ${id}`);
-            if (!/href="https?:\\/\\//.test(html)) throw new Error(`No external source link rendered for ${id}`);
+            if (!(html.includes('href="https://') || html.includes('href="http://'))) throw new Error(`No external source link rendered for ${id}`);
             if (!index.some(entry => entry.search?.includes(id))) throw new Error(`Missing allowlisted product from search index: ${id}`);
           }
           for (const id of blocked) {
