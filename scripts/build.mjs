@@ -11,8 +11,12 @@ if(!fs.existsSync(publicationPath))throw new Error("Missing data/publication.jso
 const publication=JSON.parse(fs.readFileSync(publicationPath,"utf8"));
 if(!Array.isArray(publication.public_product_ids)||publication.public_product_ids.length===0)throw new Error("data/publication.json must contain a non-empty public_product_ids array.");
 const allProducts=datasets.flatMap(d=>d.drug_products||[]);
-const allProductIds=new Set(allProducts.map(p=>p.id));
+const allProductIdList=allProducts.map(p=>p.id);
+if(allProductIdList.some(id=>typeof id!=="string"||!id.trim()))throw new Error("Every DrugProduct must have a non-empty string ID.");
+if(new Set(allProductIdList).size!==allProductIdList.length)throw new Error("Duplicate DrugProduct ID across datasets; refusing to publish.");
+const allProductIds=new Set(allProductIdList);
 const allowlist=publication.public_product_ids;
+if(!allowlist.every(id=>typeof id==="string"&&id.trim()))throw new Error("Every public_product_ids entry must be a non-empty string.");
 if(new Set(allowlist).size!==allowlist.length)throw new Error("Duplicate product ID in data/publication.json.");
 const unknownIds=allowlist.filter(id=>!allProductIds.has(id));
 if(unknownIds.length)throw new Error("Unknown product IDs in publication allowlist: "+unknownIds.join(", "));
