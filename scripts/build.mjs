@@ -64,5 +64,5 @@ const home=`<main><section class="hero"><div class="wrap"><h1>Знайти лі�
 writePage("/","Farma — каталог лікарських препаратів","Незалежний інформаційний каталог лікарських препаратів України з пошуком за назвою та діючою речовиною.",home);
 fs.writeFileSync(path.join(out,"search-index.json"),JSON.stringify(searchIndex,null,2));
 fs.writeFileSync(path.join(out,"robots.txt"),"User-agent: *\nAllow: /\n");
-console.log("Built",products.length,"drug pages and",ingredients.size,"ingredient pages.");
+console.log("Built",products.length,"drug pages and",usedIngredientIds.size,"ingredient pages.");
 
